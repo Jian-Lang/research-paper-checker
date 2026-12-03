@@ -1,6 +1,6 @@
 # Research Paper Checker
 
-A parent Codex skill that routes research paper checks to dedicated checkers. The current checker, **hallu-cite-checker**, audits citation titles, authors, years, venues and identifiers in PDF papers and LaTeX / Overleaf projects. It does not assess whether citations support claims.
+A parent Codex skill that automatically routes research paper checks to dedicated checkers. The current checker, **hallu-cite-checker**, audits citation titles, authors, years, venues and identifiers in PDF papers and LaTeX / Overleaf projects. It does not assess whether citations support claims.
 
 ## Structure
 
